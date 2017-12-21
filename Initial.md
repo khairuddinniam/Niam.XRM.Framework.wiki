@@ -9,7 +9,7 @@ var oldAmount = Initial.Get<Money>("new_amount");
 var newAmount = Get<Money>("new_amount");
 if (oldAmount.Value != newAmount.Value)
 {
-throw new InvalidPluginExecutionException("Amount is not same");
+	throw new InvalidPluginExecutionException("Amount is not same");
 }
 ```
 
