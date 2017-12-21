@@ -43,8 +43,8 @@ Set("new_parentid", new EntityReference("new_entity1", parentRef.Id));
 In early bound Set method, you must define the attribute using lambda expression and the value.
 
 ``` csharp
-Set(e=>e.new_name, "hello world");
-Set(e=>e.new_transactiondate, DateTime.UtcNow);
+Set(e => e.new_name, "hello world");
+Set(e => e.new_transactiondate, DateTime.UtcNow);
 Set(e => e.new_amount, new Money(1000m));
-Set(e=>e.new_parentid, new EntityReference(Entities.new_entity1.EntityLogicalName, parentId));
+Set(e => e.new_parentid, new EntityReference(Entities.new_entity1.EntityLogicalName, parentId));
 ```
