@@ -3,7 +3,7 @@
    * [Wrapper](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
    * [Get method is a shortcut for Wrapper.Get.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
    * [Set method is a shortcut for Wrapper.Set.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
-   * Context
+   * [Context](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Context)
    * [Initial](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Initial)
    * Service is implementation of IOrganizationService object that help you to do CRUD operation in CRM Framework.
 1. Using TestFramework
