@@ -1,4 +1,3 @@
-# Wrapper
 Wrapper is an object that holds main target entity for the plugin step. The Wrapper properties is combination between Context.Input["Target"] and properties that retrieved from database/Entity Pre-Image. All of the changes from screen and plugin will update this object and of course you can rely on this object.
 
 ## Get Method
