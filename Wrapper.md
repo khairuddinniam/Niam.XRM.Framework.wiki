@@ -1,4 +1,4 @@
-Wrapper is an object that holds main target entity for the plugin step. The Wrapper properties is combination between Context.Input["Target"] and properties that retrieved from database/Entity Pre-Image. All of the changes from screen and plugin will update this object and of course you can rely on this object.
+Wrapper is an object that holds main target entity for the plugin step. The Wrapper properties is combination between _**Context.PluginExecutionContext.InputParameters["Target"]**_ and properties that retrieved from database/Entity Pre-Image. All of the changes from screen and plugin will update this object and of course you can rely on this object.
 
 ## Get Method
 
@@ -47,4 +47,28 @@ Set(e => e.new_name, "hello world");
 Set(e => e.new_transactiondate, DateTime.UtcNow);
 Set(e => e.new_amount, new Money(1000m));
 Set(e => e.new_parentid, new EntityReference(Entities.new_entity1.EntityLogicalName, parentId));
+```
+
+## GetRelated Method
+GetRelated is a method that helps you to get related entity data (attribute with type EntityReference).
+
+### Late Bound GetRelated
+
+You must define the attribute name (string) and the ColumnSet that will be retrieved:
+
+``` csharp
+var parentWrapper = GetRelated("new_parentid", new ColumnSet("new_name", "new_amount"));
+var parentName = parentWrapper.Get<string>("new_name");
+var parentAmount = parentWrapper.Get<Money>("new_amount");
+```
+
+### Early Bound GetRelated
+
+You must define the attribute using lambda expression and the ColumnSet that will be retrieved:
+
+``` csharp
+var columnSet = new ColumnSet<Entities.new_entity1>(e => e.new_name, e=>e.new_amount);
+var parentWrapper = Wrapper.GetRelated(e => e.new_parentid, columnSet);
+string parentName = parentWrapper.Get(e => e.new_name);
+Money parentAmount = parentWrapper.Get(e => e.new_amount);
 ```
