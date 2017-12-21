@@ -169,7 +169,7 @@ public class UpdateRelatedValue : OperationBase
 ```
 
 ### Mocking Request
-You also can substitute others request when you want it using [NSubstitute](https://github.com/nsubstitute/NSubstitute)function. For example:
+You also can substitute others request when you want it using [NSubstitute](https://github.com/nsubstitute/NSubstitute) function. For example:
 
 ``` csharp
 var response = Substitute.For<WhoAmIResponse>();
