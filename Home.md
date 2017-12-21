@@ -5,5 +5,5 @@
    * [Set method is a shortcut for Wrapper.Set.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
    * Context
    * Initial
-   * Service
+   * Service is implementation of IOrganizationService object that help you to do CRUD operation in CRM Framework.
 1. Using TestFramework
