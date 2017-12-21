@@ -1,5 +1,9 @@
 # Documentation
 1. OperationBase
    * [Wrapper](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
-   * Common Operation
+   * [Get method is a shortcut for Wrapper.Get.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
+   * [Set method is a shortcut for Wrapper.Set.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
+   * Context
+   * Initial
+   * Service
 1. Using TestFramework
