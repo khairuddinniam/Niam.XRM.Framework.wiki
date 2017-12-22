@@ -37,7 +37,7 @@ public class DataRequest
 ```
 
 ## FromJson<> Method
-If you need to convert from string back to Json data, you can do it with this:
+If you need to convert from string back to Json data, you only need to pass the value type like this:
 
 ``` csharp
 var requestObj = stringJson.FromJson<DataRequest>();
