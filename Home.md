@@ -1,10 +1,15 @@
-# Documentation
-1. OperationBase
-   * [Wrapper](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
-   * [Get method is a shortcut for Wrapper.Get.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
-   * [Set method is a shortcut for Wrapper.Set.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Wrapper)
-   * [Context](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Context)
-   * [Initial](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Initial)
-   * [Common Method](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/OperationBase-Common-Method)
-   * Service is implementation of IOrganizationService object that help you to do CRUD operation in CRM Framework.
-1. [Test Driven Development in Microsoft Dynamic CRM Plugin.](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Implement-Test-Driven-Development-in-Microsoft-Dynamic-CRM-Plugin)
+Niam.Xrm.Framework support [early-bound and late-bound](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/org-service/early-bound-programming) programming. We suggest you use early-bound because it will boost your productivity even more. For the early-bound, we have a [Niam.XRM.ECGenerator] (https://github.com/khairuddinniam/Niam.XRM.ECGenerator) that will keep your entities classes as small as possible.
+
+# Concept
+We need to understand, Developing Plug-in is not easy. Developers need to learn and understand a lot of the concepts that Dynamic CRM provided. There are [Plugin Message](https://docs.microsoft.com/en-us/dynamics365/customerengagement/on-premises/developer/supported-messages-entities-plugin) (Create, Update, Delete, Retrieve, RetrieveMultiple, etc), [Execution Pipeline](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/event-framework), Execution Mode (Async or Sync), Pre/Post Image, Plugin Depth, etc.
+
+Some of them are very dynamic (in-setting) and we want you to follow our naming setting and using our framework to reduce the complexity. For example, we want you to name the Pre-Image and Post-Image to EntityImage so that the framework can get the value that it needed.
+
+1. Configuration
+1. Business Logic Class 
+* Late Bound
+* Early Bound
+1. Plugin Class
+* Late Bound
+* Early Bound
+
