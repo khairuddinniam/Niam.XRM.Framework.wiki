@@ -48,3 +48,57 @@ namespace Demo.Plugins.Business
 }
 
 ```
+
+# Basic Concept of the Framework
+
+## EntityAccessor
+Group of collection of methods or extensions that helps you to Get or Set value of an attribute.
+
+### Get Sample
+Get value of an attribute.
+```csharp
+// Late Bound Sample
+var transaction = Service.Retrive("new_transaction", transactionId, new ColumnSet("new_transactiondate"));
+var transactionDate = transaction.Get<DateTime?>("new_transactiondate");
+
+// Early Bound Sample
+var transaction = Service.Retrieve(new_transaction.EntityLogicalName,
+    transactionId,
+    new ColumnSet<new_transaction>(e => e.new_transactiondate)).toEntity<new_transaction>();
+var transactionDate = transaction.Get(e => e.new_transactiondate);
+```
+
+### GetValueOrDefault Sample (Early Bound only)
+Get the value of an object. If null, return the default value. Useful if you have logic like checking boolean value, datetime, etc.
+```csharp
+var transaction = Service.Retrieve(new_transaction.EntityLogicalName,
+    transactionId,
+    new ColumnSet<new_transaction>(e => e.new_transactiondate,
+     e => e.new_isactive)).toEntity<new_transaction>();
+// Will return DateTime.MinValue
+var transactionDate = transaction.GetValue(e => e.new_transactiondate);
+// If empty, return 1 January 2020
+var trnasactionDate2 = transaction.GetValue(e => e.new_transactiondate, new DateTime(2020, 01, 01));
+
+// Will return false if empty
+var isActive = transaction.GetValue(e => e.new_isactive);
+
+// If empty, return true
+var isActive2 = transaction.GetValue(e => e.new_isactive, true);
+```
+
+### Set Sample
+Set value of an attribute.
+```csharp
+// Late Bound Sample
+var transactionDate = new DateTime(2020, 01, 01);
+var updateTransaction = new Entity("new_transaction") { Id = transactionId}
+    .Set("new_transactiondate", transactionDate);
+Service.Update(updateTransaction);
+
+// Early Bound Sample
+var transactionDate = new DateTime(2020, 01, 01);
+var updateTransaction = new new_transaction { Id = transactionId}
+    .Set(e => e.new_transactiondate, transactionDate);
+Service.Update(updateTransaction);
+```
