@@ -6,9 +6,7 @@ We need to understand, Developing Plug-in is not easy. Developers need to learn 
 Some of them are very dynamic (in-setting) and we want you to follow our naming setting and using our framework to reduce the complexity. For example, we want you to name the Pre-Image and Post-Image to EntityImage so that the framework can get the value that it needed.
 
 1. [Configuration](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration)
-1. Business Logic Class 
-* Late Bound
-* Early Bound
+1. [Business Logic Class](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Business-Logic-Class)
 1. Plugin Class
 * Late Bound
 * Early Bound
