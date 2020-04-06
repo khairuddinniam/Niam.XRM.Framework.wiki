@@ -3,7 +3,7 @@ Niam.Xrm.Framework support [early-bound and late-bound](https://docs.microsoft.c
 # Concept
 We need to understand, Developing Plug-in is not easy. Developers need to learn and understand a lot of the concepts that Dynamic CRM provided. There are [Plugin Message](https://docs.microsoft.com/en-us/dynamics365/customerengagement/on-premises/developer/supported-messages-entities-plugin) (Create, Update, Delete, Retrieve, RetrieveMultiple, etc), [Execution Pipeline](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/event-framework), Execution Mode (Async or Sync), Pre/Post Image, Plugin Depth, etc.
 
-Some of them are very dynamic (in-setting) and we want you to follow our naming setting and using our framework to reduce the complexity. For example, we want you to name the Pre-Image and Post-Image to EntityImage so that the framework can get the value that it needed.
+Some of them are very dynamic (in-setting) and we want you to follow our naming setting and using our framework to reduce the complexity. For example, we want you to name the Pre-Image and Post-Image to EntityImage so that the framework can get the value that it needed easily (compare to existing API).
 
 For you to able to create Plugin with Niam.XRM.Framework, you only need to understand 3 of these pages:
 1. [Configuration](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration)
