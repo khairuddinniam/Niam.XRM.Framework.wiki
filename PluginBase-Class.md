@@ -1,4 +1,4 @@
-**PluginBase **class is a class that bridges the [OperationBase](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/OperationBase-Class) class to the IPlugin implementation. PluginBase becomes the trigger for the OperationBase class (Business Class).
+**PluginBase** class is a class that bridges the [OperationBase](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/OperationBase-Class) class to the IPlugin implementation. PluginBase becomes the trigger for the OperationBase class (Business Class).
 
 Making PluginBase class also simple, you just need to inherit PluginBase and automatically the IntelliSense will ask you to override the constructor and HandleExecute method. [There is a part of the configuration that you can read here](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration).
 
