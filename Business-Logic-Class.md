@@ -102,3 +102,18 @@ var updateTransaction = new new_transaction { Id = transactionId}
     .Set(e => e.new_transactiondate, transactionDate);
 Service.Update(updateTransaction);
 ```
+
+## Common Object and Method in OperationBase Class
+
+| Object / Method     | Same Like | Description |
+| ----------- | ----------- | ----------- |
+| Get     | Context.Current.Get      | For getting value of an attribute. |
+| Set  | Context.Current.Set or Context.Input.Set       | For setting value of Target attribute. |
+| Service | Context.Service | Returning current [IOrganizationService](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/org-service/iorganizationservice-interface) Object. |
+| Context | - | Returning ITransactionContext<T> Object. |
+| Context.SystemService | - | Returning IOrganizationService on behalf as Administration (Highest Privilige). | 
+| Wrapper | -  | Returning EntityWrapper of current Entity. |
+| Wrapper.Id | Context.Input.Id or Context.Current.Id or Context.Initial.Id | Return Id of current Entity. |
+| Context.PluginExecutionContext | - | Returning [IPluginExecutionContext](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/understand-the-data-context) object. |
+
+
