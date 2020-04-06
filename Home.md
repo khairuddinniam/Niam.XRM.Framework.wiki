@@ -6,7 +6,7 @@ We need to understand, Developing Plug-in is not easy. Developers need to learn 
 Some of them are very dynamic (in-setting) and we want you to follow our naming setting and using our framework to reduce the complexity. For example, we want you to name the Pre-Image and Post-Image to EntityImage so that the framework can get the value that it needed easily (compare to existing API).
 
 For you to able to create Plugin with Niam.XRM.Framework, you only need to understand 3 of these pages:
-1. [Configuration](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration)
 1. [OperationBase Class](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/OperationBase-Class)
+1. [Configuration](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration)
 1. [PluginBase Class](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/PluginBase-Class)
 
