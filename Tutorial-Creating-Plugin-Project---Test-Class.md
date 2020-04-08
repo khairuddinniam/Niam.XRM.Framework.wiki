@@ -178,4 +178,4 @@ namespace Demo.Plugins
 ```
 
 # Deployment
-To deploy this plugin, you need to merge the Niam.Xrm.Framework.dll into your plugin. You can merge these dlls using [https://github.com/dotnet/ILMerge](ILMerge) or [https://github.com/gluck/il-repack](ILRepack).
+To deploy this plugin, you need to merge the Niam.Xrm.Framework.dll into your plugin. You can merge these dlls using [ILMerge](https://github.com/dotnet/ILMerge) or [ILRepack](https://github.com/gluck/il-repack).
