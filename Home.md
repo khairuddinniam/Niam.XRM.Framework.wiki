@@ -10,3 +10,6 @@ For you to able to create Plugin with Niam.XRM.Framework, you only need to under
 1. [Configuration](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Configuration)
 1. [PluginBase Class](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/PluginBase-Class)
 
+## Tutorial
+[Tutorial](https://github.com/khairuddinniam/Niam.XRM.Framework/wiki/Tutorial-Creating-Plugin-Project---Test-Class)
+
