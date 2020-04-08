@@ -141,7 +141,6 @@ namespace Demo.Plugins.Business
 6. Run again the tests and you will find all the test success:
 ![Success Tests](https://drive.google.com/uc?export=download&id=1-k8vgKfP9GagdqNGaPMHYWGwQnfQX8xE)
 \
-\
 # Put It In Together
 Now the last part that missing is only creating the PluginBase class. 
 In the Demo.Plugins project > right-click > add new class PreTransactionCreate.cs. This is how we call our OperationBase in the plugin:
