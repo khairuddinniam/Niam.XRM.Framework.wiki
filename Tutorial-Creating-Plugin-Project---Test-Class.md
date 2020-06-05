@@ -3,7 +3,7 @@
 This tutorial will show you step by step how to make Test Driven Development Project using Niam.XRM.Framework and Niam.XRM.Framework.TestHelper nuget package.
 
 # Setup Solution and Projects
-1. Create a Solution (.sln) Project with the name Demo.Plugins.Crm. ![Create Solution](https://drive.google.com/uc?export=download&id=1LpMYI55H5KvU96a8Xdy8oFjkFdwJOWJehttps://drive.google.com/uc?export=download&id=1LpMYI55H5KvU96a8Xdy8oFjkFdwJOWJe)
+1. Create a Solution (.sln) Project with the name Demo.Plugins.Crm. ![Create Solution](https://drive.google.com/uc?export=download&id=1LpMYI55H5KvU96a8Xdy8oFjkFdwJOWJe)
 1. In the Demo.Plugins.Crm, right click, Add > New Project > Class Library (.NET Framework version 4.6.2) > Name Demo.Plugins > Ok.![Create Plugin Project](https://drive.google.com/uc?export=download&id=1LPvJMH0mjSHhZ9f15X7FVg7uo9WGw4NQ)
 1. In Demo.Plugins Project, right-click > Manage NuGet Packages > Browse and search for Niam.XRM.Framework > Install. It will help to add the dependencies as well.![Adding Niam.XRM.Framework Nuget Package](https://drive.google.com/uc?export=download&id=1iXGeyHB67oMkIl-HoJigjw24nr9vn0_p)
 1. In Demo.Plugins Project, right-click > Properties > Choose Signing at the sidebar > Check Sign the assembly > At the lookup select <New..> > Put Key file name as "key" > Uncheck Protect my key file with a password > Ok. (Plugin dll required to be signed in the CRM)
