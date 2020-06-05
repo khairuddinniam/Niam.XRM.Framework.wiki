@@ -3,15 +3,15 @@
 This tutorial will show you step by step how to make Test Driven Development Project using Niam.XRM.Framework and Niam.XRM.Framework.TestHelper nuget package.
 
 # Setup Solution and Projects
-1. Create a Solution (.sln) Project with the name Demo.Plugins.Crm. ![Create Solution](https://drive.google.com/uc?export=download&id=1LpMYI55H5KvU96a8Xdy8oFjkFdwJOWJe)
-1. In the Demo.Plugins.Crm, right click, Add > New Project > Class Library (.NET Framework version 4.6.2) > Name Demo.Plugins > Ok.![Create Plugin Project](https://drive.google.com/uc?export=download&id=1LPvJMH0mjSHhZ9f15X7FVg7uo9WGw4NQ)
-1. In Demo.Plugins Project, right-click > Manage NuGet Packages > Browse and search for Niam.XRM.Framework > Install. It will help to add the dependencies as well.![Adding Niam.XRM.Framework Nuget Package](https://drive.google.com/uc?export=download&id=1iXGeyHB67oMkIl-HoJigjw24nr9vn0_p)
+1. Create a Solution (.sln) Project with the name Demo.Plugins.Crm. ![Create Solution](https://drive.google.com/uc?export=view&id=1LpMYI55H5KvU96a8Xdy8oFjkFdwJOWJe)
+1. In the Demo.Plugins.Crm, right click, Add > New Project > Class Library (.NET Framework version 4.6.2) > Name Demo.Plugins > Ok.![Create Plugin Project](https://drive.google.com/uc?export=view&id=1LPvJMH0mjSHhZ9f15X7FVg7uo9WGw4NQ)
+1. In Demo.Plugins Project, right-click > Manage NuGet Packages > Browse and search for Niam.XRM.Framework > Install. It will help to add the dependencies as well.![Adding Niam.XRM.Framework Nuget Package](https://drive.google.com/uc?export=view&id=1iXGeyHB67oMkIl-HoJigjw24nr9vn0_p)
 1. In Demo.Plugins Project, right-click > Properties > Choose Signing at the sidebar > Check Sign the assembly > At the lookup select <New..> > Put Key file name as "key" > Uncheck Protect my key file with a password > Ok. (Plugin dll required to be signed in the CRM)
 1. Download the [Entities.zip](https://drive.google.com/file/d/1NgbjmDDROct16uzvjOsavMQAJGE_SvI7/view?usp=sharing), extract the file Entities.cs and put in the root of Demo.Plugins folder > Add that file inside the Project.\
-![Adding Entities](https://drive.google.com/uc?export=download&id=1Hw3Y18pm5HNnseP5jMYnRLOlzlF2YKqt)
-1. In solution Demo.Plugins.Crm, right-click, add new project > Select Test in the sidebar > Choose Unit Test Project (.NET Framework) > Name it Demo.Plugins.Tests > Ok.![Creating Test Project](https://drive.google.com/uc?export=download&id=1rQw_ONAN8YKkLtV3xRAouKQ23dqSs5xH)
+![Adding Entities](https://drive.google.com/uc?export=view&id=1Hw3Y18pm5HNnseP5jMYnRLOlzlF2YKqt)
+1. In solution Demo.Plugins.Crm, right-click, add new project > Select Test in the sidebar > Choose Unit Test Project (.NET Framework) > Name it Demo.Plugins.Tests > Ok.![Creating Test Project](https://drive.google.com/uc?export=view&id=1rQw_ONAN8YKkLtV3xRAouKQ23dqSs5xH)
 1. In Demo.Plugins.Tests project, right-click > Manage NuGet Packages > Browse and search for Niam.XRM.Framework.TestHelper > Install.
-1. In Demo.Plugins.Tests Reference, right-click > Add Reference > Select Project at the sidebar > Choose Demo.Plugins > Ok. ![Add Demo.Plugins in the reference](https://drive.google.com/uc?export=download&id=1zBBN_eF7CDeX9bF4oPJYUUhSU5zG2iP-)
+1. In Demo.Plugins.Tests Reference, right-click > Add Reference > Select Project at the sidebar > Choose Demo.Plugins > Ok. ![Add Demo.Plugins in the reference](https://drive.google.com/uc?export=view&id=1zBBN_eF7CDeX9bF4oPJYUUhSU5zG2iP-)
 
 Until this step, we already finish setup all the dependencies for the project. Next you will learn how to make a simple Business Logic (OperationBase) and Test Class and Method for it.
 
@@ -91,7 +91,7 @@ namespace Demo.Plugins.Tests.Business
 }
 ```
 4. After the test class ready, we can try to run the tests. In the Test Explorer you will find these 2 tests:
-![Failed Tests](https://drive.google.com/uc?export=download&id=1MONt-GAhEzDF3NU9xMpaNCWPIUuEZDax)
+![Failed Tests](https://drive.google.com/uc?export=view&id=1MONt-GAhEzDF3NU9xMpaNCWPIUuEZDax)
 5. Changed the SetTransactionName.cs like below code:
 ```csharp
 using System;
@@ -139,7 +139,7 @@ namespace Demo.Plugins.Business
 }
 ```
 6. Run again the tests and you will find all the test success:
-![Success Tests](https://drive.google.com/uc?export=download&id=1-k8vgKfP9GagdqNGaPMHYWGwQnfQX8xE)
+![Success Tests](https://drive.google.com/uc?export=view&id=1-k8vgKfP9GagdqNGaPMHYWGwQnfQX8xE)
 
 # Put It In Together
 Now the last part that missing is only creating the PluginBase class. 
